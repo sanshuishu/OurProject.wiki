@@ -3,7 +3,7 @@
 六合彩
 
 **团队成员介绍：**
-* 沈淑：201606120049    [我的github](https://www.github.com/sanshuishu)(本队项目管理github地址)
+* 沈淑：201606120049    [我的github](https://www.github.com/sanshuishu/OurProject)(本队项目管理github地址)
 * 黄泳棋：201606120048  [我的github](https://www.github.com/lawnlawn)
 * 冯斌：201606120024    [我的github](https://www.github.com/BinGuo666)
 * 林海宏：201606120028  [我的github](https://www.github.com/linSeek)
