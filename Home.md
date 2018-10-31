@@ -1,6 +1,6 @@
 ### 团队介绍
 **团队名称：**
-六合彩
+非常6+1
 
 **团队成员介绍：**
 * 沈淑：201606120049    [我的github](https://www.github.com/sanshuishu/OurProject)(本队项目管理github地址)
