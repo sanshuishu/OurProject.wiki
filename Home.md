@@ -12,7 +12,7 @@
 * 赵铭杰：201606120026  [我的github](https://www.github.com/pakhochiu)
 
 **团队成员合照：**
-
+![我们的合照](https://github.com/sanshuishu/OurProject/blob/master/photo.jpg)
 
 **团队成员角色：**
 * 开发：冯斌、林海宏、陈力铭、赵铭杰
