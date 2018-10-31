@@ -9,7 +9,7 @@
 * 林海宏：201606120028  [我的github](https://www.github.com/linSeek)
 * 李耀强：201606120027  [我的github](https://www.github.com/leo0620)
 * 陈力铭：201606120034  [我的github](https://www.github.com/CCCCLM)
-* 赵铭杰：2016061200    
+* 赵铭杰：201606120026  [我的github](https://www.github.com/pakhochiu)
 
 **团队成员合照：**
 
